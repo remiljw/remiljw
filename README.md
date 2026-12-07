@@ -4,7 +4,7 @@ I'm a cloud engineer in Lisbon. I run production AWS and Kubernetes, and build A
 
 **Open source**
 - **[judgeloop](https://github.com/remiljw/judgeloop)**: get a second opinion on your agent's work, from other agents. Works with Claude Code, Codex, Grok and Antigravity.
-- 148 merged pull requests to [Peer Community In](https://github.com/pci-dev/pci), a free peer review platform for scientists. Cut its test time from 8 to 3 minutes.
+- [148 merged pull requests](https://github.com/pci-dev/pci/pulls?q=is%3Apr+is%3Amerged+author%3Aremiljw) to [Peer Community In](https://github.com/pci-dev/pci), a free peer review platform for scientists. Cut its test time from 8 to 3 minutes.
 
 **Building**
 - **Sabu Labs**: our first AI product is in development.
