@@ -9,13 +9,6 @@ I'm a cloud engineer in Lisbon. I run production AWS and Kubernetes, and build A
 **Building**
 - **Sabu Labs**: our first AI product is in development.
 
-**Cloud work**
-- Moved a high-traffic service from ECS to EKS.
-- Moved infrastructure from CloudFormation to Terraform across dev, acceptance and production.
-- Moved secrets from AWS Secrets Manager to HashiCorp Vault.
-- Cut time to resolve incidents by 40% with better monitoring and alerts.
-- Ended outages from expired certificates by automating renewal with Python and Lambda.
-
 **Stack**
 
 | | |
