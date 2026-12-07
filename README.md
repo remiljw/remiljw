@@ -2,8 +2,11 @@
 
 I'm a cloud engineer in Lisbon. I run production AWS and Kubernetes, and build AI products at [Sabu Labs](https://sabulabs.com).
 
-**Building**
+**Open source**
 - **[judgeloop](https://github.com/remiljw/judgeloop)**: get a second opinion on your agent's work, from other agents. Works with Claude Code, Codex, Grok and Antigravity.
+- 148 merged pull requests to [Peer Community In](https://github.com/pci-dev/pci), a free peer review platform for scientists. Cut its test time from 8 to 3 minutes.
+
+**Building**
 - **Sabu Labs**: our first AI product is in development.
 
 **Cloud work**
@@ -13,14 +16,11 @@ I'm a cloud engineer in Lisbon. I run production AWS and Kubernetes, and build A
 - Cut time to resolve incidents by 40% with better monitoring and alerts.
 - Ended outages from expired certificates by automating renewal with Python and Lambda.
 
-**Open source**
-- 148 merged pull requests to [Peer Community In](https://github.com/pci-dev/pci), a free peer review platform for scientists. Cut its test time from 8 to 3 minutes.
-
 **Stack**
 
 | | |
 |---|---|
-| **Cloud** | AWS (EKS, ECS, Lambda, RDS, Batch, EventBridge), Azure |
+| **Cloud** | AWS, Azure |
 | **Platform** | Kubernetes, Helm, ArgoCD, Docker, Kong, HashiCorp Vault |
 | **Infrastructure as code** | Terraform, Terragrunt, CloudFormation |
 | **CI/CD** | GitHub Actions, CircleCI, Jenkins, Travis CI |
